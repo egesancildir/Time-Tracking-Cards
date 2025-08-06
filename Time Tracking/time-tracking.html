@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Time Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="time-tracking-dashboard.css">
+</head>
+<body>
+
+<main class="dashboard">
+  <section class="profile">
+    <div class="profile_top">
+      <img src="images/image-jeremy.png" alt="Hero" class="profile_avatar">
+      <div class="profile_info">
+        <p class="profile_subtitle">Report for</p>
+        <h1 class="profile_name">Jeremy Robson</h1>
+      </div>
+    </div>
+    <div class="profile_filters">
+      <button class="filter-btn" data-period="daily">Daily</button>
+      <button class="filter-btn active" data-period="weekly">Weekly</button>
+      <button class="filter-btn" data-period="monthly">Monthly</button>
+    </div>
+  </section>
+
+
+    <section class="cards" id="cards-container">
+      <!-- Kartlar JavaScript ile eklenecek -->
+    </section>
+  </main>
+
+  <script src="time-tracking-dashboard.js"></script>
+</body>
+</html>
